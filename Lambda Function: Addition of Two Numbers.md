@@ -10,7 +10,16 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 Add code here
+```
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
+f = lambda a, b: a + b
+
+print("Sum:", f(a, b))
+```
 ## Output
+<img width="1212" height="185" alt="image" src="https://github.com/user-attachments/assets/abcc9268-9c02-46c8-8a27-f489e25b82e7" />
 
 ## Result
+Thus, the Python program to define a lambda function that accepts two arguments and returns their sum was successfully executed, and the output was verified.
